@@ -1,7 +1,4 @@
-# Only track reviewed files
-*
-!/.gitignore
-!/README.md
-!/index.html
-!/manifest.json
-!/panel.js
+node_modules/
+artifacts/
+.env*
+*.log

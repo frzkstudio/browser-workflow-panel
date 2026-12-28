@@ -1,0 +1,34 @@
+:root { color-scheme: light; font: 16px/1.5 system-ui, sans-serif; color: #22251f; background: #e9e9df; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1080px; margin: 0 auto; padding: 24px; }
+.brand { display: flex; justify-content: space-between; align-items: center; padding: 0 0 20px; }
+.brand strong { font-size: 23px; }
+.brand span { color: #454d42; font-size: 14px; }
+.layout { display: grid; grid-template-columns: 1.1fr 1fr; gap: 16px; align-items: stretch; }
+.event, .checkout { border-radius: 20px; padding: 28px; }
+.event { background: #173e37; color: #f4f3e5; display: flex; flex-flow: column; justify-content: space-between; }
+.eyebrow { color: #bde8a1; font: 700 13px/1.5 system-ui; letter-spacing: 0.10em; }
+h1 { font-size: clamp(35px, 6vw, 56px); letter-spacing: -0.06em; line-height: 1.02; margin: 18px 0; }
+.event-bottom { border-top: 1px solid #638273; margin-top: 60px; padding-top: 14px; display: flex; gap: 10px; justify-content: space-between; }
+.event-bottom strong { color: #d1f695; }
+.checkout { background: #fffcf5; }
+h2 { line-height: 1.15; margin: 0 0 20px; font-size: 25px; letter-spacing: -0.025em; }
+dl { margin: 0 0 16px; }
+dl div { display: flex; justify-content: space-between; margin-bottom: 8px; font-variant-numeric: tabular-nums; }
+dd { margin: 0; }
+.total { border-top: 1px solid #d1d6cc; padding-top: 10px; font-weight: 750; }
+.promo { display: flex; align-items: center; gap: 8px; padding: 10px; background: #edf1e5; border-radius: 8px; }
+input { accent-color: #235548; width: 18px; height: 18px; }
+button { width: 100%; border: 0; background: #235548; color: #fff; border-radius: 9px; padding: 12px 16px; margin-top: 11px; font: inherit; font-weight: 700; cursor: pointer; }
+button:disabled { cursor: default; opacity: .55; }
+#message:not(:empty), #receipt { background: #faedca; border-left: 4px solid #a87620; padding: 9px 12px; margin: 14px 0 0; }
+#receipt { background: #e3f2d8; border-left-color: #387040; }
+#receipt p, #receipt h3 { margin: 3px 0; }
+.scope { color: #526057; font-size: 13px; margin-bottom: 0; }
+@media (max-width: 640px) {
+  main { padding: 14px; }
+  .layout { grid-template-columns: 1fr; }
+  .event, .checkout { padding: 19px; }
+  .event-bottom { margin-top: 22px; }
+}
